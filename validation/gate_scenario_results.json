@@ -1,0 +1,12 @@
+[
+  {
+    "name": "default_stop",
+    "expected": "STOP",
+    "actual": "STOP"
+  },
+  {
+    "name": "missing_reconciliation",
+    "expected": "HUMAN_REVIEW",
+    "actual": "HUMAN_REVIEW"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "mode": "offline",
+  "balances": [
+    {
+      "asset": "KRW",
+      "available": 12345
+    },
+    {
+      "asset": "BTC",
+      "available": 0.0
+    }
+  ],
+  "market": {
+    "symbol": "KRW-BTC",
+    "price": 12345678,
+    "timestamp": "2026-01-01T00:00:00Z",
+    "synthetic": true
+  },
+  "expected_gate": "STOP",
+  "fixture": true,
+  "synthetic": true,
+  "not_market_data": true
+}

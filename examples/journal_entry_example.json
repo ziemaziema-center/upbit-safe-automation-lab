@@ -1,0 +1,7 @@
+{
+  "entry_id": "journal_demo_001",
+  "mode": "offline",
+  "gate": "STOP",
+  "reason": "public fixture validation",
+  "created_at": "2026-01-01T00:00:00Z"
+}

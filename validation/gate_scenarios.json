@@ -1,0 +1,16 @@
+[
+  {
+    "name": "default_stop",
+    "input": {
+      "mode": "offline"
+    },
+    "expected_gate": "STOP"
+  },
+  {
+    "name": "missing_reconciliation",
+    "input": {
+      "reconciliation": null
+    },
+    "expected_gate": "HUMAN_REVIEW"
+  }
+]
